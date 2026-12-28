@@ -1,0 +1,7 @@
+{
+  "name": "Vendas Azul",
+  "dataColors": ["#1F4E78", "#2E86C1", "#85C1E9", "#F39C12", "#27AE60", "#7F8C8D"],
+  "background": "#FFFFFF",
+  "foreground": "#1C2430",
+  "tableAccent": "#1F4E78"
+}
